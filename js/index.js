@@ -63,3 +63,35 @@ messageList.appendChild(newMessage);
 event.target.reset();
 
 });
+
+// PROJECTS (Fetch API)
+
+fetch("https://api.github.com/users/aschiefee/repos")   
+  .then((response) => {
+    if (!response.ok) {
+      throw new Error(`Request failed with status ${response.status}`);
+    }
+    return response.json();              
+  })
+  .then((data) => {
+    const repositories = data;           
+    console.log(repositories);           
+
+    // Same pattern as your Skills section
+    const projectSection = document.querySelector("#projects");
+    const projectList = projectSection.querySelector("ul");
+
+    for (let i = 0; i < repositories.length; i++) {
+      const project = document.createElement("li");  
+      project.innerText = repositories[i].name;       
+      projectList.appendChild(project);               
+    }
+  })
+  .catch((error) => {
+    console.error("Could not load projects:", error);
+
+    const projectSection = document.querySelector("#projects");
+    const message = document.createElement("p");
+    message.innerText = "Sorry, projects couldn't be loaded right now. Please try again later.";
+    projectSection.appendChild(message);              
+  });

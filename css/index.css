@@ -199,3 +199,31 @@ form[name="leave_message"] button:hover {
         width: 100%;
     }
 }
+
+#projects {
+    scroll-margin-top: 4rem;
+}
+
+
+/* PROJECTS */
+#projects ul {
+    display: flex;         
+    flex-wrap: wrap;       
+    gap: 1rem;
+    list-style: none;
+    padding: 0;
+}
+
+#projects li {
+    padding: 0.5rem 1rem;
+    border: 1px solid antiquewhite;
+    border-radius: 4px;
+    background-color: rgba(148, 47, 47, 0.441);
+}
+
+@media (max-width: 600px) {
+    #projects ul {
+        flex-direction: column;   
+    }
+}
+
