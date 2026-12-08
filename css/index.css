@@ -1,4 +1,3 @@
-
 body {
   background-color: rgb(195, 62, 82);
   color:white; 
@@ -226,4 +225,3 @@ form[name="leave_message"] button:hover {
         flex-direction: column;   
     }
 }
-
