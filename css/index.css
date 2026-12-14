@@ -225,3 +225,16 @@ form[name="leave_message"] button:hover {
         flex-direction: column;   
     }
 }
+
+/* EXPERIENCE */
+.experience-list {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 1rem;
+    list-style: none;
+    padding: 0;
+}
+
+.experience-list .experience {
+    flex: 1 1 250px;
+}

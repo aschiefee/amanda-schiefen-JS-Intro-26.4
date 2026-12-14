@@ -24,6 +24,7 @@ function showArtworks() {
       const imageBase = json.config.iiif_url; 
 
       statusMessage.innerText = "";
+      resultsList.innerHTML = ""; 
 
     
       for (let i = 0; i < artworks.length; i++) {
@@ -79,11 +80,11 @@ function showExhibitions() {
       const imageBase = json.config.iiif_url;
 
       statusMessage.innerText = "";
+      resultsList.innerHTML = ""; 
 
       for (let i = 0; i < exhibitions.length; i++) {
         const item = document.createElement("li");
 
-        // Skip the image if image_id is null
         if (exhibitions[i].image_id) {
           const img = document.createElement("img");
           img.src = `${imageBase}/${exhibitions[i].image_id}/full/843,/0/default.jpg`;
