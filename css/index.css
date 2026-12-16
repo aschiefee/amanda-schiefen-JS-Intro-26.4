@@ -152,6 +152,9 @@ form[name="leave_message"] button:hover {
 /* MESSAGE LIST */
 
 #messages ul {
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
     list-style: none;
     padding: 0;
 }
