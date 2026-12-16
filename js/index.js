@@ -43,9 +43,16 @@ const messageSection = document.querySelector("#messages");
 const messageList = messageSection.querySelector("ul");
 
 const newMessage = document.createElement("li");
-newMessage.innerHTML = 
-`<a href="mailto:${usersEmail}">${usersName}</a> <span> wrote: ${usersMessage}</span>`
-;
+
+const authorLink = document.createElement("a");
+authorLink.href = `mailto:${usersEmail}`;
+authorLink.textContent = usersName;
+
+const messageText = document.createElement("span");
+messageText.textContent = ` wrote: ${usersMessage}`;
+
+newMessage.appendChild(authorLink);
+newMessage.appendChild(messageText);
 
 const removeButton = document.createElement("button");
 removeButton.innerText = "remove";
